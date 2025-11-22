@@ -1,0 +1,57 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #030330;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+#errorMsg {
+    color: red;
+}
+
+.task-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    margin-top: 20px;
+    gap: 15px;
+}
+
+.task-item {
+    background: #f2f2f2;
+    padding: 15px;
+    border-radius: 5px;
+    position: relative;
+}
+
+.delete-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    border: none;
+    background: red;
+    color: white;
+    padding: 5px;
+}
+
+@media (max-width: 600px) {
+    form {
+        flex-direction: column;
+    }
+}
